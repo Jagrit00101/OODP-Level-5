@@ -13,7 +13,7 @@ public class comstudent {
 		addStudent("meowww");
 		
 		displayInfo();
-		searchStudent("Anish");
+		deleteStudent("Jagrit");
 		
 		
 	}
@@ -30,14 +30,25 @@ public class comstudent {
 			System.out.println(student);
 		}
 	}
-	public static void searchStudent(String name) {
-		if(students.contains(name)) {
-			System.out.println(name+" found.");
+	public static void deleteStudent(String name) {
+		if(students.remove(name)) {
+			System.out.println(name+" record deleted succesfully");
 		}
 		else {
-			System.out.println(name+" not found.");
+			System.out.println(name+" record not found.");
 			
 		}
 	}
 
 }
+
+
+//public static void searchStudent(String name) {
+//	if(students.contains(name)) {
+//		System.out.println(name+" found.");
+//	}
+//	else {
+//		System.out.println(name+" not found.");
+//		
+//	}
+//}
