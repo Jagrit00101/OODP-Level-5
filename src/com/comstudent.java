@@ -1,0 +1,33 @@
+package com;
+import java.util.ArrayList;
+
+public class comstudent {
+	static ArrayList<String> students = new ArrayList<>();
+	
+	public static void main(String[] args) {
+		System.out.println("Student Management System");
+		System.out.println("-------------------------");
+		
+		addStudent("Jagrit");
+		addStudent("Anna mujhey dard key kabil bana diya");
+		addStudent("meowww");
+		
+		displayInfo();
+		
+		
+	}
+	
+	public static void addStudent(String name) {
+		students.add(name);
+		System.out.println(name+" added succesfully");
+		
+		
+	}
+	public static void displayInfo() {
+		System.out.println("Student id:");
+		for(String student: students) {
+			System.out.println(student);
+		}
+	}
+
+}
