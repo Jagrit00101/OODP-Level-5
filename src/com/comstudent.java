@@ -43,12 +43,3 @@ public class comstudent {
 }
 
 
-//public static void searchStudent(String name) {
-//	if(students.contains(name)) {
-//		System.out.println(name+" found.");
-//	}
-//	else {
-//		System.out.println(name+" not found.");
-//		
-//	}
-//}
