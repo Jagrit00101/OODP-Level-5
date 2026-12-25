@@ -13,6 +13,7 @@ public class comstudent {
 		addStudent("meowww");
 		
 		displayInfo();
+		searchStudent("Anish");
 		
 		
 	}
@@ -27,6 +28,15 @@ public class comstudent {
 		System.out.println("Student id:");
 		for(String student: students) {
 			System.out.println(student);
+		}
+	}
+	public static void searchStudent(String name) {
+		if(students.contains(name)) {
+			System.out.println(name+" found.");
+		}
+		else {
+			System.out.println(name+" not found.");
+			
 		}
 	}
 
