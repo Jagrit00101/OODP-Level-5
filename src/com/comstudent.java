@@ -13,7 +13,7 @@ public class comstudent {
 		addStudent("meowww");
 		
 		displayInfo();
-		deleteStudent("Jagrit");
+		searchStudent("Jagrit");
 		
 		
 	}
